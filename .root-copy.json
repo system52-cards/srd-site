@@ -110,6 +110,7 @@
  "assets/javascripts/lunr/min/lunr.zh.min.js",
  "assets/javascripts/lunr/tinyseg.js",
  "assets/javascripts/lunr/wordcut.js",
+ "assets/javascripts/outdated-banner.js",
  "assets/javascripts/suit-styling.js",
  "assets/javascripts/workers/search.2c215733.min.js",
  "assets/javascripts/workers/search.2c215733.min.js.map",
